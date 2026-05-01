@@ -13,7 +13,7 @@
 | Base de datos | PostgreSQL | 15+ | Relacional, robusta, soportada por Railway |
 | Autenticación | JWT + Passport | — | Stateless, compatible con Railway/Vercel |
 | Hashing | bcrypt | — | Estándar para contraseñas seguras |
-| Testing E1 | Jest + React Testing Library | 29.x | Tests unitarios backend y componentes frontend |
+| Testing E1 | Jest | 29.x | Tests unitarios backend y componentes frontend |
 | Testing E3 | Playwright | _(futuro)_ | E2E en navegador real, planificado para Entrega 3 |
 | CI/CD | GitHub Actions | — | Integración nativa con GitHub |
 | Hosting frontend | Vercel | — | Deploy automático desde GitHub, CDN global |
@@ -25,7 +25,7 @@
 
 Jest fue elegido para Entrega 1 porque:
 - Permite probar la **lógica de negocio** de los servicios NestJS de forma aislada (sin base de datos real).
-- Con **React Testing Library** permite verificar el comportamiento de componentes desde la perspectiva del usuario.
+- Permite verificar el comportamiento de componentes React desde la perspectiva del usuario.
 - Los mocks de repositorios TypeORM hacen los tests rápidos y deterministas.
 - Compatible nativamente con TypeScript a través de `ts-jest` (backend) y `babel-jest` (frontend).
 - Genera reportes de **cobertura de código** integrados.
@@ -58,6 +58,6 @@ Jest fue elegido para Entrega 1 porque:
 
 | Entrega | Herramienta | Tipo |
 |---|---|---|
-| Entrega 1 | Jest + React Testing Library | Unitarios |
+| Entrega 1 | Jest | Unitarios |
 | Entrega 2 | Jest + Supertest | Integración |
 | Entrega 3 | Playwright | E2E (navegador real) |

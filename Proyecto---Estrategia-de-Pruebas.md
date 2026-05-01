@@ -6,7 +6,7 @@ La estrategia de pruebas de CampusLink se construye de forma incremental a lo la
 
 | Entrega | Tipo de pruebas | Herramienta | Cobertura objetivo |
 |---|---|---|---|
-| Entrega 1 | Unitarios | Jest + React Testing Library | Servicios backend + componentes frontend |
+| Entrega 1 | Unitarios | Jest | Servicios backend + componentes frontend |
 | Entrega 2 | Unitarios + Integración | Jest + Supertest | Postulaciones, roles, notificaciones |
 | Entrega 3 | E2E (End-to-End) | Playwright | Flujos completos desde el navegador |
 
