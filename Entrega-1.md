@@ -3,7 +3,7 @@
 **Fecha de entrega:** 1 de mayo de 2026
 **Tag GitHub:** [`v1.0-entrega1`](https://github.com/CampusLink-INF301/CampusLink/releases/tag/v1.0-entrega1)
 **Release:** [GitHub Release v1.0-entrega1](https://github.com/CampusLink-INF301/CampusLink/releases/tag/v1.0-entrega1)
-**Video:** _[pendiente — agregar link YouTube]_
+**Video:** [CampusLinks: inicio_de_sesion](https://youtu.be/D4eBd_2WBCk); [CampusLinks: ingreso_de_usuario_no_existente_1](https://youtu.be/fOztfnzAbvU); [CampusLinks: creacion_de_usuario_1](https://youtu.be/MA8TjJYaySc); [CampusLinks: creacion_de_oportunidad](https://youtu.be/zXurm_6rjFg) 
 
 ---
 
