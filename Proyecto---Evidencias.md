@@ -54,17 +54,19 @@ Time:        0.628 s
 
 > _Agregar capturas de la aplicación corriendo._
 
-| Pantalla | Captura |
+| Pantalla | Estado |
 |---|---|
 | Lista de oportunidades | <img width="600" alt="image" src="https://github.com/user-attachments/assets/07d057d4-2271-4b59-94d3-437c37a67aa4" /> |
 | Formulario crear oportunidad | <img width="600" alt="image" src="https://github.com/user-attachments/assets/15791787-972d-4530-9b95-19846135b9e5" /> |
 | Detalle de oportunidad | <img width="600" alt="image" src="https://github.com/user-attachments/assets/4dc4030c-cffe-486a-922d-f2f1e8cd2f30" /> |
-| Login / Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/c88d7f10-ce00-4093-a853-6d63d53b8d1b" /> |
-| Login / Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/7d23aec5-7946-43ae-a0bc-6bb7c5cfbc96" /> |
+| Login | <img width="600" alt="image" src="https://github.com/user-attachments/assets/c88d7f10-ce00-4093-a853-6d63d53b8d1b" /> |
+| Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/7d23aec5-7946-43ae-a0bc-6bb7c5cfbc96" /> |
 | Tablero JIRA (tickets Done) | <img width="600" alt="image" src="https://github.com/user-attachments/assets/1dcef831-9f62-4acf-bbab-aced07d26c97" /> |
-| Output `npm test` backend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/9fbb58bd-322a-4940-95fc-42a03cabc60a" /> |
-| Output `npm test` frontend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/95b7803b-f2ea-4344-84d8-f8e4b60e706f" /> |
-
+| Output `npm test` backend | <img width="1305" height="764" alt="image" src="https://github.com/user-attachments/assets/2eb96038-293d-48a7-97aa-7174b72a3cda" /> |
+| Output `npm test` backend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/79f7ae46-368f-45f1-a3a8-f230fdb207e3" /> |
+| Output `npm test` backend | <img width="692" height="561" alt="image" src="https://github.com/user-attachments/assets/18f688de-6a8c-4934-92e2-016793f03e5d" /> |
+| Output `npm test` frontend | <img width="1308" height="482" alt="image" src="https://github.com/user-attachments/assets/8938476b-76ad-4f4d-8271-6f8a859192b8" /> |
+| Output `npm test` frontend | <img width="636" height="552" alt="image" src="https://github.com/user-attachments/assets/260884d4-b34f-4ae7-82d2-79890c680dd8" /> |
 ---
 
 ### Tablero JIRA
