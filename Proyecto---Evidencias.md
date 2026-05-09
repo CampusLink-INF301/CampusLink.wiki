@@ -56,11 +56,14 @@ Time:        0.628 s
 
 | Pantalla | Captura |
 |---|---|
-| Lista de oportunidades | [pendiente] |
-| Formulario crear oportunidad | [pendiente] |
-| Detalle de oportunidad | [pendiente] |
-| Formulario editar | [pendiente] |
-| Login / Register | [pendiente] |
+| Lista de oportunidades | <img width="600" alt="image" src="https://github.com/user-attachments/assets/07d057d4-2271-4b59-94d3-437c37a67aa4" /> |
+| Formulario crear oportunidad | <img width="600" alt="image" src="https://github.com/user-attachments/assets/15791787-972d-4530-9b95-19846135b9e5" /> |
+| Detalle de oportunidad | <img width="600" alt="image" src="https://github.com/user-attachments/assets/4dc4030c-cffe-486a-922d-f2f1e8cd2f30" /> |
+| Login / Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/c88d7f10-ce00-4093-a853-6d63d53b8d1b" /> |
+| Login / Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/7d23aec5-7946-43ae-a0bc-6bb7c5cfbc96" /> |
+| Tablero JIRA (tickets Done) | <img width="600" alt="image" src="https://github.com/user-attachments/assets/1dcef831-9f62-4acf-bbab-aced07d26c97" /> |
+| Output `npm test` backend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/9fbb58bd-322a-4940-95fc-42a03cabc60a" /> |
+| Output `npm test` frontend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/95b7803b-f2ea-4344-84d8-f8e4b60e706f" /> |
 
 ---
 
