@@ -170,33 +170,12 @@ Ver resultados detallados en [Proyecto - Evidencias](Proyecto---Evidencias).
 
 | Pantalla | Estado |
 |---|---|
-| Lista de oportunidades | pendiente |
-| Formulario crear oportunidad | pendiente |
-| Detalle de oportunidad | pendiente |
-| Login / Register | pendiente |
-| Tablero JIRA (tickets Done) | pendiente |
-| Output `npm test` backend | pendiente |
-| Output `npm test` frontend | pendiente |
+| Lista de oportunidades | <img width="600" alt="image" src="https://github.com/user-attachments/assets/07d057d4-2271-4b59-94d3-437c37a67aa4" /> |
+| Formulario crear oportunidad | <img width="600" alt="image" src="https://github.com/user-attachments/assets/15791787-972d-4530-9b95-19846135b9e5" /> |
+| Detalle de oportunidad | <img width="600" alt="image" src="https://github.com/user-attachments/assets/4dc4030c-cffe-486a-922d-f2f1e8cd2f30" /> |
+| Login / Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/c88d7f10-ce00-4093-a853-6d63d53b8d1b" /> |
+| Login / Register | <img width="600" alt="image" src="https://github.com/user-attachments/assets/7d23aec5-7946-43ae-a0bc-6bb7c5cfbc96" /> |
+| Tablero JIRA (tickets Done) | <img width="600" alt="image" src="https://github.com/user-attachments/assets/1dcef831-9f62-4acf-bbab-aced07d26c97" /> |
+| Output `npm test` backend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/9fbb58bd-322a-4940-95fc-42a03cabc60a" /> |
+| Output `npm test` frontend | <img width="600" alt="image" src="https://github.com/user-attachments/assets/95b7803b-f2ea-4344-84d8-f8e4b60e706f" /> |
 
----
-
-## Problemas encontrados y soluciones
-
-| Problema | Impacto | Solución aplicada |
-|---|---|---|
-| `setupFilesAfterFramework` no es una clave válida en Jest — debía ser `setupFilesAfterEnv` | `@testing-library/jest-dom` no se cargaba; matchers como `toBeInTheDocument()` fallaban | Corregida la clave en el bloque `jest` de `package.json` |
-| `import.meta.env` en `api/client.ts` rompe Jest (CommonJS no soporta `import.meta`) | Todos los tests del API fallaban al intentar importar el módulo | Creado `src/api/__mocks__/client.ts`; Jest usa el mock automáticamente cuando se llama `jest.mock('./client')` |
-| `TextEncoder is not defined` al usar `react-router-dom` en tests con jsdom | `OpportunityCard.test.tsx` no podía correr porque react-router-dom usa `TextEncoder` internamente | Agregado polyfill `TextEncoder`/`TextDecoder` desde `util` de Node en `setupTests.ts` |
-| `ts-jest` fallaba con TypeScript 6 por `rootDir` no definido y `baseUrl` deprecado | Los 3 spec files del backend no compilaban | Agregado `rootDir: "./src"` e `ignoreDeprecations: "6.0"` en `tsconfig.json` del backend |
-| `DATABASE_URL` interna de Railway no funciona en desarrollo local | El backend no podía conectarse a la base de datos al correr localmente | Usar `DATABASE_PUBLIC_URL` (junction.proxy.rlwy.net) para desarrollo local; `DATABASE_URL` solo funciona dentro de la red de Railway |
-
----
-
-## Supuestos y dependencias específicas de E1
-
-- El equipo tiene 4 integrantes (el curso indica 3) — acordado con el docente.
-- En Entrega 1, cualquier usuario puede crear/editar/eliminar oportunidades sin control por roles. El RBAC se implementa en Entrega 2.
-- Se usa `synchronize: true` en TypeORM en desarrollo para que el esquema se cree automáticamente. En producción (Railway) se usará migrations.
-- La variable `VITE_API_URL` del frontend debe apuntar a la URL del backend de Railway cuando se despliega en Vercel.
-- La variable `FRONTEND_URL` del backend debe incluir la URL de Vercel para que CORS permita las peticiones.
-- Los tests E2E con Playwright están planificados para Entrega 3; en esta entrega solo se usan tests unitarios con Jest.
