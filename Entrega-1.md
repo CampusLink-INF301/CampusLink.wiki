@@ -10,7 +10,7 @@
 ## Objetivo de la entrega
 
 Construir el MVP de CampusLink con las funcionalidades prioritarias de la plataforma, implementando un CRUD completo para la entidad principal (Oportunidades) con autenticación JWT, y pruebas unitarias con **Jest** que validen la lógica de negocio del sistema.
-
+- [Presentación Entrega 1](https://usmcl-my.sharepoint.com/:p:/r/personal/jose_mezap_usm_cl/Documents/[CampusLink_Presentacion.pptx](https://usmcl-my.sharepoint.com/:p:/r/personal/jose_mezap_usm_cl/Documents/CampusLink_Presentacion.pptx?d=w2dfaaa43ff25459a9ded88555a557ac6&csf=1&web=1&e=gk5GIG)?d=w2dfaaa43ff25459a9ded88555a557ac6&csf=1&web=1&e=gk5GIG)
 ---
 
 ## Alcance implementado
