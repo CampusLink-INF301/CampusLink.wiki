@@ -1,7 +1,7 @@
 # Entrega 2
 
 **Fecha de entrega:** Mayo 2026
-**Tag GitHub:** [`v2.0-entrega2`](https://github.com/CampusLink-INF301/CampusLink/releases)
+**Tag GitHub:** [`v2.0-entrega2`](https://github.com/CampusLink-INF301/CampusLink/releases/tag/v2.0-entrega2)
 **Video:** _[pendiente — agregar link YouTube]_
 
 ---
