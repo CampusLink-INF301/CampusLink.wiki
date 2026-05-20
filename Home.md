@@ -25,7 +25,7 @@ Bienvenido a la documentación del proyecto **CampusLink — Red de Oportunidade
 ## Entregas
 
 - [Entrega 1](Entrega-1) — MVP CampusLink (CRUD + Jest)
-- Entrega 2 — _(pendiente)_
+- [Entrega 2](Entrega-2) — CI/CD con GitHub Actions + Discord + 2 nuevos requerimientos
 - Entrega 3 — _(pendiente, E2E con Playwright)_
 
 ---
